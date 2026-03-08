@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Starter Kit: Kick Drum
+     MicPositions: Close;OHLeft;OHRight;Room
+     RRGroups: 4 round-robin layers
+     Velocity: 4 layers (pp/mp/mf/ff)
+     Root: C1 = MIDI 36
+     OneShot: true, PitchTracking: false
+-->
+<samplemap ID="Starter_Kick" SaveMode="1" RRGroupAmount="4" MicPositions="Close;OHLeft;OHRight;Room">
+  <!-- Velocity layer 1 (pp): 0-31 -->
+  <!-- RR Group 1 -->
+  <sample ID="0"  FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_pp_RR1.wav"  Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="1"  FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_pp_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="2"  FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_pp_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="3"  FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_pp_RR1.wav"  Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <!-- RR Group 2 -->
+  <sample ID="4"  FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_pp_RR2.wav" Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="5"  FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_pp_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="6"  FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_pp_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="7"  FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_pp_RR2.wav"  Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <!-- RR Group 3 -->
+  <sample ID="8"  FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_pp_RR3.wav" Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="9"  FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_pp_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="10" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_pp_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="11" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_pp_RR3.wav"  Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <!-- RR Group 4 -->
+  <sample ID="12" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_pp_RR4.wav" Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="13" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_pp_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="14" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_pp_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="15" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_pp_RR4.wav"  Root="36" HiKey="36" LoKey="36" LoVel="0"  HiVel="31"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- Velocity layer 2 (mp): 32-63 — pattern repeats for RR1-4 -->
+  <sample ID="16" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mp_RR1.wav" Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="17" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mp_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="18" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mp_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="19" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mp_RR1.wav"  Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="20" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mp_RR2.wav" Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="21" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mp_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="22" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mp_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="23" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mp_RR2.wav"  Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="24" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mp_RR3.wav" Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="25" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mp_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="26" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mp_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="27" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mp_RR3.wav"  Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="28" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mp_RR4.wav" Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="29" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mp_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="30" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mp_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="31" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mp_RR4.wav"  Root="36" HiKey="36" LoKey="36" LoVel="32" HiVel="63"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- Velocity layer 3 (mf): 64-95 -->
+  <sample ID="32" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mf_RR1.wav" Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="33" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mf_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="34" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mf_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="35" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mf_RR1.wav"  Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="36" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mf_RR2.wav" Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="37" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mf_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="38" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mf_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="39" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mf_RR2.wav"  Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="40" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mf_RR3.wav" Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="41" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mf_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="42" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mf_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="43" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mf_RR3.wav"  Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="44" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_mf_RR4.wav" Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="45" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_mf_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="46" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_mf_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="47" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_mf_RR4.wav"  Root="36" HiKey="36" LoKey="36" LoVel="64" HiVel="95"  RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- Velocity layer 4 (ff): 96-127 -->
+  <sample ID="48" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_ff_RR1.wav" Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="49" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_ff_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="50" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_ff_RR1.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="51" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_ff_RR1.wav"  Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="52" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_ff_RR2.wav" Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="53" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_ff_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="54" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_ff_RR2.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="55" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_ff_RR2.wav"  Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="56" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_ff_RR3.wav" Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="57" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_ff_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="58" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_ff_RR3.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="59" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_ff_RR3.wav"  Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="3" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="60" FileName="{EXP_FOLDER}Samples/Kick/Kick_Close_ff_RR4.wav" Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="61" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHL_ff_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="62" FileName="{EXP_FOLDER}Samples/Kick/Kick_OHR_ff_RR4.wav"   Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="63" FileName="{EXP_FOLDER}Samples/Kick/Kick_Room_ff_RR4.wav"  Root="36" HiKey="36" LoKey="36" LoVel="96" HiVel="127" RRGroup="4" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+</samplemap>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Drum Library — Default Preset
+     Loaded on init: sets all mic faders to unity, all FX wet to minimum,
+     selects Starter Kit, no solo/mute.
+-->
+<Preset name="Default" category="Factory">
+  <MixerState>
+    <Channel id="Close"   volume="0.0"  pan="0.0"  mute="0" solo="0"/>
+    <Channel id="OHLeft"  volume="0.0"  pan="-0.3" mute="0" solo="0"/>
+    <Channel id="OHRight" volume="0.0"  pan="0.3"  mute="0" solo="0"/>
+    <Channel id="Room"    volume="-6.0" pan="0.0"  mute="0" solo="0"/>
+    <Master  volume="0.0"/>
+  </MixerState>
+  <FXState>
+    <PlateReverb  wet="-60.0" predelay="10.0"  damping="0.0"  ir="Small_Plate"/>
+    <RoomReverb   wet="-60.0" predelay="20.0"  damping="0.0"  ir="Small_Room"/>
+    <SnareReverb  wet="-60.0" predelay="5.0"   hicut="8000.0" ir="Rock"/>
+    <SlapDelay    wet="0.0"   time="120.0"     feedback="0.2" tempoSync="0"/>
+  </FXState>
+  <KitState>
+    <Drummer name="Starter Kit"/>
+    <Kit     name="Starter Kit A"/>
+    <Transpose value="0"/>
+  </KitState>
+</Preset>

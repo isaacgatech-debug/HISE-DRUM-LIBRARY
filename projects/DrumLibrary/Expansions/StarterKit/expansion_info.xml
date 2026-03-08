@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ExpansionSettings>
+  <UUID value="starter-kit-001"/>
+  <Tags value="drums,starter,allround"/>
+  <Description value="Starter Kit — all-around drum kit for testing and demo purposes. Includes Kick, Snare, HiHat, Toms, and Cymbals with 4 mic positions."/>
+  <Name value="Starter Kit"/>
+  <Drummer value="Starter"/>
+  <Style value="All-Around"/>
+  <Version value="1.0.0"/>
+</ExpansionSettings>

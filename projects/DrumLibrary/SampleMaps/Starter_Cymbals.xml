@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Starter Kit: Cymbals (Crash + Ride + China)
+     MicPositions: Close;OHLeft;OHRight;Room
+     MIDI note map (GM standard):
+       49 = Crash 1  |  57 = Crash 2
+       51 = Ride Bell/Bow  |  53 = Ride Bell
+       52 = China Cymbal
+       55 = Splash
+     RRGroups: 4  |  Velocity: 2 layers (soft/hard)
+     OneShot: true, PitchTracking: false
+-->
+<samplemap ID="Starter_Cymbals" SaveMode="1" RRGroupAmount="4" MicPositions="Close;OHLeft;OHRight;Room">
+
+  <!-- ===== CRASH 1 (MIDI 49) ===== -->
+  <sample ID="0"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Close_soft_RR1.wav"  Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="1"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHL_soft_RR1.wav"    Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="2"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHR_soft_RR1.wav"    Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="3"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Room_soft_RR1.wav"   Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="4"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Close_soft_RR2.wav"  Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="5"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHL_soft_RR2.wav"    Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="6"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHR_soft_RR2.wav"    Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="7"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Room_soft_RR2.wav"   Root="49" HiKey="49" LoKey="49" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="8"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Close_hard_RR1.wav"  Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="9"  FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHL_hard_RR1.wav"    Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="10" FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHR_hard_RR1.wav"    Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="11" FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Room_hard_RR1.wav"   Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="12" FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Close_hard_RR2.wav"  Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="13" FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHL_hard_RR2.wav"    Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="14" FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_OHR_hard_RR2.wav"    Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="15" FileName="{EXP_FOLDER}Samples/Cymbals/Crash1_Room_hard_RR2.wav"   Root="49" HiKey="49" LoKey="49" LoVel="64" HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- ===== RIDE BOW (MIDI 51) ===== -->
+  <sample ID="16" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_Close_soft_RR1.wav" Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="17" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_OHL_soft_RR1.wav"   Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="18" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_OHR_soft_RR1.wav"   Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="19" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_Room_soft_RR1.wav"  Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="20" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_Close_soft_RR2.wav" Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="21" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_OHL_soft_RR2.wav"   Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="22" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_OHR_soft_RR2.wav"   Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="23" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_Room_soft_RR2.wav"  Root="51" HiKey="51" LoKey="51" LoVel="0"  HiVel="63"  RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="24" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_Close_hard_RR1.wav" Root="51" HiKey="51" LoKey="51" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="25" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_OHL_hard_RR1.wav"   Root="51" HiKey="51" LoKey="51" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="26" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_OHR_hard_RR1.wav"   Root="51" HiKey="51" LoKey="51" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="27" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bow_Room_hard_RR1.wav"  Root="51" HiKey="51" LoKey="51" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- ===== RIDE BELL (MIDI 53) ===== -->
+  <sample ID="28" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_Close_RR1.wav"     Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="29" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_OHL_RR1.wav"       Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="30" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_OHR_RR1.wav"       Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="31" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_Room_RR1.wav"      Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="32" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_Close_RR2.wav"     Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="33" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_OHL_RR2.wav"       Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="34" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_OHR_RR2.wav"       Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="35" FileName="{EXP_FOLDER}Samples/Cymbals/Ride_Bell_Room_RR2.wav"      Root="53" HiKey="53" LoKey="53" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- ===== CRASH 2 (MIDI 57) ===== -->
+  <sample ID="36" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_Close_soft_RR1.wav"  Root="57" HiKey="57" LoKey="57" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="37" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_OHL_soft_RR1.wav"    Root="57" HiKey="57" LoKey="57" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="38" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_OHR_soft_RR1.wav"    Root="57" HiKey="57" LoKey="57" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="39" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_Room_soft_RR1.wav"   Root="57" HiKey="57" LoKey="57" LoVel="0"  HiVel="63"  RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="40" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_Close_hard_RR1.wav"  Root="57" HiKey="57" LoKey="57" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="41" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_OHL_hard_RR1.wav"    Root="57" HiKey="57" LoKey="57" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="42" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_OHR_hard_RR1.wav"    Root="57" HiKey="57" LoKey="57" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="43" FileName="{EXP_FOLDER}Samples/Cymbals/Crash2_Room_hard_RR1.wav"   Root="57" HiKey="57" LoKey="57" LoVel="64" HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+
+  <!-- ===== SPLASH (MIDI 55) ===== -->
+  <sample ID="44" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_Close_RR1.wav"        Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="45" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_OHL_RR1.wav"          Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="46" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_OHR_RR1.wav"          Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="47" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_Room_RR1.wav"         Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="1" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="48" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_Close_RR2.wav"        Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="49" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_OHL_RR2.wav"          Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="50" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_OHR_RR2.wav"          Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+  <sample ID="51" FileName="{EXP_FOLDER}Samples/Cymbals/Splash_Room_RR2.wav"         Root="55" HiKey="55" LoKey="55" LoVel="0"  HiVel="127" RRGroup="2" Volume="0" Pan="0" Normalized="0" Pitch="0" SampleStart="0" SampleEnd="-1" LoopEnabled="0" SampleState="0"/>
+</samplemap>

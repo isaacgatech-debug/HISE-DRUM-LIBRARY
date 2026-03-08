@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<UserSettings>
+  <Company value="Drum Library" type="TEXT" description="Company Name"/>
+  <CompanyCode value="Dlib" type="TEXT" description="Company Code (4 characters, first must be uppercase)"/>
+  <CompanyURL value="http://www.drumlibrary.com" type="TEXT" description="Company Website"/>
+  <CompanyCopyright value="&#169;2026, Drum Library" type="TEXT" description="Company Copyright"/>
+  <TeamDevelopmentID value=""/>
+</UserSettings>
